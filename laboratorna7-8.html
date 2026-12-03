@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Тортики &amp; Тістечка</title>
+  <link rel="stylesheet" href="laboratorna7-8.css">
+</head>
+<body>
+
+  <div class="page-wrapper">
+    <input type="radio" name="category-filter" id="filter-all" class="filter-radio" checked>
+    <input type="radio" name="category-filter" id="filter-pie" class="filter-radio">
+    <input type="radio" name="category-filter" id="filter-pastry" class="filter-radio">
+    <input type="radio" name="category-filter" id="filter-roll" class="filter-radio">
+    <input type="radio" name="category-filter" id="filter-cake" class="filter-radio">
+    <input type="radio" name="category-filter" id="filter-cheesecake" class="filter-radio">
+
+    <header class="site-header">
+      <h1 class="site-logo">Тортики <span class="amp">&amp;</span> Тістечка</h1>
+    </header>
+
+    <div class="content-layout">
+      <aside class="filters-sidebar">
+        <div class="calories-mock">
+          <p class="calories-title">Калорії у порції</p>
+          <div class="range-track-mock">
+            <span class="range-dot range-dot-start"></span>
+            <span class="range-line"></span>
+            <span class="range-dot range-dot-end"></span>
+          </div>
+          <p class="calories-caption">Від 0 до 400 кКал</p>
+        </div>
+
+        <nav class="filter-buttons" aria-label="Фільтр за видами виробів">
+          <label for="filter-pie" class="filter-btn btn-pie">Пиріг</label>
+          <label for="filter-pastry" class="filter-btn btn-pastry">Тістечко</label>
+          <label for="filter-roll" class="filter-btn btn-roll">Рулет</label>
+          <label for="filter-cake" class="filter-btn btn-cake">Торт</label>
+          <label for="filter-cheesecake" class="filter-btn btn-cheesecake">Сирник</label>
+          <label for="filter-all" class="filter-btn btn-reset">Скинути фільтр</label>
+        </nav>
+      </aside>
+
+      <main class="catalog-main">
+        <div class="recipes-grid">
+
+          <article class="recipe-card" data-category="cake">
+            <div class="recipe-media">
+              <img src="cake-smetankovyi.jpg" alt="Торт: Сметанковий" class="recipe-img">
+            </div>
+            <div class="recipe-body">
+              <h2 class="recipe-name">Торт: Сметанковий</h2>
+            </div>
+            <div class="recipe-footer">
+              <span class="recipe-kcal">Калорії у порції 265 кКал</span>
+            </div>
+          </article>
+
+          <article class="recipe-card" data-category="pastry">
+            <div class="recipe-media">
+              <img src="pastry-mafin.jpg" alt="Тістечко: Мафін" class="recipe-img">
+            </div>
+            <div class="recipe-body">
+              <h2 class="recipe-name">Тістечко: Мафін</h2>
+            </div>
+            <div class="recipe-footer">
+              <span class="recipe-kcal">Калорії у порції 305 кКал</span>
+            </div>
+          </article>
+
+          <article class="recipe-card" data-category="cheesecake">
+            <div class="recipe-media">
+              <img src="syrnyky-try-yahody.jpg" alt="Сирники: Три ягоди" class="recipe-img">
+            </div>
+            <div class="recipe-body">
+              <h2 class="recipe-name">Сирники: Три ягоди</h2>
+            </div>
+            <div class="recipe-footer">
+              <span class="recipe-kcal">Калорії у порції 450 кКал</span>
+            </div>
+          </article>
+
+          <article class="recipe-card" data-category="cake">
+            <div class="recipe-media">
+              <img src="cake-smachnyi.jpg" alt="Торт: Смачний" class="recipe-img">
+            </div>
+            <div class="recipe-body">
+              <h2 class="recipe-name">Торт: Смачний</h2>
+            </div>
+            <div class="recipe-footer">
+              <span class="recipe-kcal">Калорії у порції 523 кКал</span>
+            </div>
+          </article>
+
+          <article class="recipe-card" data-category="roll">
+            <div class="recipe-media">
+              <img src="roll-svyatkovyi.jpg" alt="Рулет: Святковий" class="recipe-img">
+            </div>
+            <div class="recipe-body">
+              <h2 class="recipe-name">Рулет: Святковий</h2>
+            </div>
+            <div class="recipe-footer">
+              <span class="recipe-kcal">Калорії у порції 380 кКал</span>
+            </div>
+          </article>
+
+          <article class="recipe-card" data-category="pie">
+            <div class="recipe-media">
+              <img src="pie-svyato-u-babusi.jpg" alt="Пиріг: Свято у бабусі" class="recipe-img">
+            </div>
+            <div class="recipe-body">
+              <h2 class="recipe-name">Пиріг: Свято у бабусі</h2>
+            </div>
+            <div class="recipe-footer">
+              <span class="recipe-kcal">Калорії у порції 298 кКал</span>
+            </div>
+          </article>
+
+          <article class="recipe-card" data-category="cake">
+            <div class="recipe-media">
+              <img src="cake-vedmedyk.jpg" alt="Торт: Ведмедик" class="recipe-img">
+            </div>
+            <div class="recipe-body">
+              <h2 class="recipe-name">Торт: Ведмедик</h2>
+            </div>
+            <div class="recipe-footer">
+              <span class="recipe-kcal">Калорії у порції 600 кКал</span>
+            </div>
+          </article>
+
+          <article class="recipe-card" data-category="pastry">
+            <div class="recipe-media">
+              <img src="pastry-zhyvi-kvity.jpg" alt="Тістечко: Живі квіти" class="recipe-img">
+            </div>
+            <div class="recipe-body">
+              <h2 class="recipe-name">Тістечко: Живі квіти</h2>
+            </div>
+            <div class="recipe-footer">
+              <span class="recipe-kcal">Калорії у порції 438 кКал</span>
+            </div>
+          </article>
+
+          <article class="recipe-card" data-category="pastry">
+            <div class="recipe-media">
+              <img src="pastry-lymonne-z-makom.jpg" alt="Тістечко: Лимонне з маком" class="recipe-img">
+            </div>
+            <div class="recipe-body">
+              <h2 class="recipe-name">Тістечко: Лимонне з маком</h2>
+            </div>
+            <div class="recipe-footer">
+              <span class="recipe-kcal">Калорії у порції 348 кКал</span>
+            </div>
+          </article>
+
+        </div>
+      </main>
+    </div>
+
+    <footer class="site-footer">
+      <div class="footer-contacts">
+        <span>Контакти:</span>
+        <a href="mailto:tortik@smakota.ua" class="footer-mail">tortik@smakota.ua</a>
+      </div>
+      <div class="footer-copy">© 2019 Smakota</div>
+    </footer>
+  </div>
+
+</body>
+</html>
